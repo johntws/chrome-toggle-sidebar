@@ -33,7 +33,7 @@ On first run, macOS will prompt you to grant **Accessibility** permissions in **
     <string>com.chrome-sidebar-toggle</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/JONATEH/projects/chrome-sidebar-toggle/build/release/ChromeSidebarToggle</string>
+        <string>/Users/john/projects/chrome-sidebar-toggle/.build/release/ChromeSidebarToggle</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
